@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raphael L. Orcena</title>
+<style>
+	html, body {
+		font-family: "Segoe UI Variable Display";
+		font-size: 90%;
+		height: 100%;
+		margin: 0;
+		padding: 0;
+		display: flex;
+		flex-direction: column;
+		align-items: left;
+	}
+	body {
+		background: linear-gradient(to bottom, #260a1f, #400d0f);
+		background-repeat: no-repeat;
+		background-attachment: fixed;
+		background-size: cover;
+		margin-left: 250px;
+		margin-right: 30px;
+		margin-top: 40px;
+	}
+	.navbar {
+		position: fixed;
+		top: 0;
+		left: 0;
+		height: 100%;
+		width: 160px;
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+		padding-top: 40px;
+		padding-left: 25px;
+	}
+	.navbar a, .navbar div {
+		display: block;
+		width: 100%;
+		padding: 12px 15px;
+		color: #ffffff;
+		text-decoration: none;
+		font-size: 120%;
+		cursor: pointer;
+	}
+	.navbar div {
+		text-align: left;
+		font-size: 90%;
+	}
+	.navbar a:hover {
+		background-color: rgba(255, 255, 255, 0.1);
+	}
+	.box {
+		width: auto;
+		box-sizing: border-box;
+		text-align: left;
+		background-color: rgba(255, 255, 255, 0.08);
+		border-radius: 5px;
+		padding: 20px 20px 20px 30px;
+		margin: 3px 0;
+		display: flex;
+		flex-direction: column;
+		gap: 20px;
+		position: relative;
+		animation: flyout 0.4s ease-out;
+	}
+	@keyframes flyout {
+		from {
+			transform: translateX(20px);
+			opacity: 0;
+		}
+		to {
+			transform: translateX(0);
+			opacity: 1;
+		}
+	}
+	.boxheader {
+		background-color: rgba(255, 255, 255, 0.04);
+		width: 100%;
+		padding: 8px 30px;
+		position: absolute;
+		top: 0;
+		left: 0;
+		border-top-left-radius: 5px;
+		border-top-right-radius: 5px;
+		box-sizing: border-box;
+	}
+	.box p {
+		color: #ffffff;
+	}
+	.imgbox {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	.info p, .info h1 {
+		margin: 0;
+		padding: 0;
+		line-height: 1.5;
+	}
+	#infoaftername {
+		opacity: 0.5;
+	}
+	.info h1 {
+		font-size: 140%;
+	}
+	#infoafterheader {
+		margin-top: 50px;
+		padding-left: 30px;
+	}
+	#noth1 {
+		font-size: 110%;
+		margin: 0;
+		padding: 0;
+		line-height: 2.5;
+	}
+	#idpic {
+		border-radius: 50%;
+		width: 80px;
+		height: 80px;
+	}
+</style>
+</head>
+<body>
+
+<div class="navbar">
+	<div class="imgbox">
+		<img src="id.jpg" id="idpic">
+	</div>
+	<div class="info">
+		<h1>Raphael L. Orcena</h1>
+		<p id="infoaftername">raphael.orcena.31@gmail.com</p>
+		<p id="infoaftername">+639151243537</p>
+		<p id="infoaftername">Bacolod City</p>
+	</div>
+	<a onclick="showSection('about')">About</a>
+	<a onclick="showSection('experience')">Experience</a>
+	<a onclick="showSection('education')">Education</a>
+	<a onclick="showSection('works')">Works</a>
+</div>
+
+<div id="about" class="box">
+	<div class="boxheader">
+		<p id="noth1">About</p>
+	</div>
+	<div class="info" id="infoafterheader">
+		<p>
+A passionate computer enthusiast with interests in both desktop and mobile technologies, always striving to be on top of things in the tech world. Currently engaged in front-end development for desktop and web-based applications and committed to refining his back-end work. Has accumulated real world experience across office, retail, and factory floor environments, eventually developing a strong understanding of how to present, explain, and sell technology-related products and solutions to a wide range of audiences. Also an art enthusiast and a hobbyist photographer, he enjoys creating images traditionally and using computer graphic design tools. When there is no coding projects on the horizon and has a little bit of time, he enjoys tinkering with mobile phone hardware, experimenting with repairs and modifications, assembling or upgrading custom PC builds, and even tinkers with Arduino-related stuff.
+	</div>
+</div>
+
+<div id="specialties" class="box">
+	<div class="boxheader">
+		<p id="noth1">Relevant skills</p>
+	</div>
+	<div class="info" id="infoafterheader">
+		<p id="noth1">Front-end development for web-based and desktop applications.</p>
+		<p id="infoaftername">Understanding of colour combination usage and UI polish.</p><br>
+
+		<p id="noth1">Can comprehend and do a bit of back-end work.</p>
+		<p id="infoaftername">Offering assistance to senior and lead programmers to refine their systems.</p><br>
+
+		<p id="noth1">Can work his way around computer hardware</p>
+		<p id="infoaftername">PC assembly, basic networking setups on Internet cafés, and even refurbishing mobile phones</p><br>
+
+		<p id="noth1">Proficient in graphic design tools</p>
+		<p id="infoaftername">Adobe Photoshop, Illustrator, and even video editors like Premiere Pro.</p><br>
+
+		<p id="noth1">Marketing and convincing power</p>
+		<p id="infoaftername">A result of selling Apple devices at the mall and old Nokia mobiles in his own business.</p><br>
+
+		<p id="noth1">Communication in the English Language in written or spoken forms.</p>
+		<p id="infoaftername">English is the official business language of the world, and that is crucial for corporate</p><br>
+	</div>
+</div>
+
+<div id="experience" class="box">
+	<div class="boxheader">
+		<p id="noth1">Experience</p>
+	</div>
+	<div class="info" id="infoafterheader">
+
+		<p id="noth1">Running my own business again, an online mobile phone store and repair center.</p>
+		<p id="infoaftername">Bacolod City. Owner (2022-)</p>
+		<p id="infoaftername">Initially sold older, discontinued iPhone models, and transitioned to vintage 2000s-era Nokia keypad phones.</p><br>
+
+		<p id="noth1">Coca-Cola Beverages Philippines, Inc.</p>
+		<p id="infoaftername">Mansilingan, Bacolod City. Sorter Crew (2021 - 2022)</p>
+		<p id="infoaftername">Mainly monitored finished beverage products, and weeded out rejects. Was also sometimes a machine operator and segregator of bottles.</p><br>
+
+		<p id="noth1">iStore Digital Lifestyle Inc.</p>
+		<p id="infoaftername">SM Bacolod City and Ayala Malls Capitol Central. Sales and Inventory Officer (2018 - 2020)</p>
+		<p id="infoaftername">Chiefly sold Apple products in the front line and offered helpdesk-style service. Was also tasked with tracking inventory to avoid variances.</p><br>
+
+		<p id="noth1">Ran my own business, an RTW clothing store.</p>
+		<p id="infoaftername">Handumanan, Bacolod City. Owner (2018)</p>
+		<p id="infoaftername">Rented a space in Handumanan and used my accumulated money to sell various kinds of fashion.</p><br>
+
+		<p id="noth1">Vallacar Transit Inc. (Ceres Liner)</p>
+		<p id="infoaftername">Mansilingan, Bacolod City. Encoder (2017-2018)</p>
+		<p id="infoaftername">Encoded employee loans and checked their submitted paper requirements.</p><br>
+	</div>
+</div>
+
+<div id="education" class="box">
+	<div class="boxheader">
+		<p id="noth1">Education</p>
+	</div>
+	<div class="info" id="infoafterheader">
+		<p id="noth1">STI West Negros University</p>
+		<p id="infoaftername">Burgos St. Bacolod City</p>
+		<p id="infoaftername">Bachelor of Science in Computer Programming</p><br>
+
+		<p id="noth1">LasalTech Computer Learning Center</p>
+		<p id="infoaftername">Kabankalan City</p>
+		<p id="infoaftername">Associate's Degree in Computer Programming (NCIV certified)</p><br>
+	</div>
+</div>
+
+<div id="accolades" class="box">
+	<div class="boxheader">
+		<p id="noth1">Accolades and awards</p>
+	</div>
+	<div class="info" id="infoafterheader">
+
+		<p id="noth1">Dean's Lister (all the way from 2022 to 2026)</p>
+		<p id="infoaftername">STI West Negros University, College of Information and Communications Technology</p>
+		<p id="infoaftername"></p><br>
+
+		<p id="noth1">Freshman Awardee (AY 2022-2023)</p>
+		<p id="infoaftername">STI West Negros University</p>
+		<p id="infoaftername"></p><br>
+
+		<p id="noth1">Academic Excellence Award (AY 2022-2023)</p>
+		<p id="infoaftername">STI West Negros University, College of Information and Communications Technology</p>
+		<p id="infoaftername"></p><br>
+
+		<p id="noth1">Champion: Red Sentinels at Kasadyahan 2024 (Committee)</p>
+		<p id="infoaftername">STI West Negros University</p>
+		<p id="infoaftername"></p><br>
+
+		<p id="noth1">JavaQuest Champion at the 2023 CICT Olympics</p>
+		<p id="infoaftername">STI West Negros University, College of Information and Communications Technology</p>
+		<p id="infoaftername"></p><br>
+	</div>
+</div><br><br>
+
+<div id="works" class="box">
+	<div class="boxheader">
+		<p id="noth1">Works</p>
+	</div>
+	<div class="info" id="infoafterheader">
+
+		<p id="noth1">CIPHER System</p>
+		<p id="infoaftername">A crime-deterring web based system with forecasting abilities. IT Capstone project, a team effort. Front-end developer for this.</p><br>
+
+		<p id="noth1">RD-04 "Ardie", the Sumobot</p>
+		<p id="infoaftername">A yellow sumobot who rams through everything it goes through. 1st runner up during the IT Elective III Sumobot battle. Best in design awarded too. Also a team effort, I constructed the machine.</p><br>
+
+		<p id="noth1">CodeQuest: Web-based video game</p>
+		<p id="infoaftername">You control a player student who fixes bugs in a corrupted world. I did the artwork, the music and some bug fixes.</p><br>
+
+		<p id="noth1">Car Park Management System</p>
+		<p id="infoaftername">Event-driven C# Project. Reserves and organizes car parking functions into a single program. Worked on UI and UX.</p><br>
+	</div>
+</div>
+
+<script>
+	function showSection(sectionId) {
+		document.querySelectorAll('.box').forEach(box => {
+			box.style.display = 'none';
+		});
+		document.getElementById(sectionId).style.display = 'flex';
+
+		if (sectionId === 'about') {
+			document.getElementById('specialties').style.display = 'flex';
+		}
+
+		if (sectionId === 'education') {
+    			document.getElementById('education').style.display = 'flex';
+    			document.getElementById('accolades').style.display = 'flex';
+		}
+	}
+
+	document.addEventListener('DOMContentLoaded', () => {
+		showSection('about');
+	});
+</script>
+
+</body>
+</html>
